@@ -1,32 +1,32 @@
-# Hello, I'm Naresh Thakur
+# Naresh Thakur
 
-I'm an **engineering leader** who stays **hands-on** with code, architecture, and building systems that scale.
+17 years shipping production software — from founding a company at 22 to scaling engineering orgs to 80+ people to architecting AI systems for Fortune 500 clients.
 
-🚀 If you are Exploring AI, MLOps, Vibe Coding or upskilling in tech? [Book a quick session →](https://topmate.io/thinklikeacto/)
+My work sits at the intersection of two things — building high-performing engineering teams and building AI-first products. I've led LLM, Generative AI, and Agentic AI initiatives in production, and helped organisations move from isolated AI experiments to systems that deliver measurable outcomes.
 
-
-I work across **JavaScript (Node.js, React)**, **Python**, and a wide range of **AI/ML frameworks**. Lately, my focus has been on developing **AI-first systems** using **LLMs**, **Generative AI**, and **agentic workflows**, along with setting up strong **MLOps pipelines** for versioning, deployment, and monitoring.
-
-
-This GitHub is where I document my experiments, share projects, and explore ideas across complete AI lifecycle:
-
-🧠 **Problem Framing** → 📥 **Data Collection** → 🧹 **Data Processing** → 🧪 **Model Development** → 📊 **Evaluation** → 📦 **Versioning** → 🚀 **Deployment** → 📉 **Monitoring** → 🔁 **Retraining**
-
-<!--
-- 🤖 **Large Language Models (LLMs)** – fine-tuning, evaluation, prompt engineering
-- 🕹️ **Agentic AI** – multi-agent orchestration, tool integration, reasoning workflows
-- 🛠️ **MLOps** – versioning, monitoring, CI/CD, retraining loops using MLflow, Docker, Kubernetes
-- ☁️ **Cloud Infrastructure** – AWS (EC2, Lambda, SageMaker), Terraform, GitHub Actions
-- 📚 **Vector Search & Retrieval** – FAISS, Pinecone, Elastic, MongoDB
--->
-My focus is not just on research — but on **execution**. I believe great AI should be **useful, reliable, and production-ready**.
-
-If you're working on anything exciting in this space — or just want to talk AI, systems, or engineering leadership — feel free to connect.
-
-
-🔗 [LinkedIn](https://www.linkedin.com/in/thinklikeacto/)  
-✍️ [Medium Blog](https://thinklikeacto.medium.com/)
-
-> _“Think like a CTO, build like an engineer.”_
+Companies are pouring money into AI tools and have no idea if it's working. That's the gap I'm focused on.
 
 ---
+
+**What you'll find here**
+
+Experiments, builds, and documented thinking across the AI engineering stack — RAG pipelines, agentic workflows, LLM evaluation, MCP integrations, and documentation-driven development with Claude Code and Cursor.
+
+I build with:
+- **Agentic AI** — LangChain · LangGraph · MCP · Multi-agent orchestration
+- **RAG & Vector Search** — FAISS · Pinecone · OpenSearch · Cloudflare Vectorize
+- **LLM Platforms** — OpenAI · Anthropic Claude · AWS Bedrock · Azure OpenAI · Vertex AI
+- **Infra & MLOps** — Docker · Kubernetes · Terraform · CI/CD · GPU model deployment
+- **Languages** — Python · TypeScript · Node.js
+
+---
+
+**Writing & thinking**
+
+📝 [Medium](https://thinklikeacto.medium.com/)
+🔗 [LinkedIn](https://www.linkedin.com/in/thinklikeacto/)
+
+<!-- ✍️ [Think Like a CTO — Substack](https://thinklikeacto.substack.com/) -->
+---
+
+> *"Think like a CTO. Build like an engineer."*
