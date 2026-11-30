@@ -1,91 +1,91 @@
-# Hey, I'm Naresh Thakur 👋
+# Naresh Thakur
 
-**Engineering Leader · AI Architect · "Think Like a CTO" Guy**
+**Applied AI Architect · Engineering Leader · Think Like a CTO**
 
-17 years shipping production software — from founding a company at 22, to scaling engineering orgs to 80+ people, to wiring AI agents into Fortune 500 workflows.
-
-My current obsession: figuring out why companies spend millions on AI tools and can't tell if any of it is working.
+I design and ship AI systems that run in production at enterprise scale —  
+multi-agent orchestration, RAG pipelines with evaluation loops, and LLM observability infrastructure.  
+Not pilots. Not POCs. Systems that NASDAQ-listed companies depend on.
 
 > *"Think like a CTO. Build like an engineer."*
 
 ---
 
-## 🧠 About Me
+## 🧠 What I Work On
 
-I sit at the intersection of two things most people treat as separate:
+17 years in production software. The last several at the intersection of enterprise engineering and applied AI.
 
-- **Building high-performing engineering teams** — the humans, the culture, the org design
-- **Building AI-first products** — the systems, the architecture, the actual code
+My work covers the full stack from architecture to deployment:
 
-I've led LLM, Generative AI, and Agentic AI initiatives in production. I've helped organisations move from "we ran a ChatGPT pilot" to AI systems that deliver measurable outcomes.
+- **Agentic systems** — multi-agent coordination, state machines, tool execution, failure recovery across distributed workflows
+- **RAG infrastructure** — retrieval pipeline design, chunking strategies, re-ranking, hybrid search, context grounding
+- **LLM evaluation** — traces, scorer libraries, curated datasets, CI quality gates that block deploys on regression
+- **AI ROI instrumentation** — measuring whether AI actually moves engineering delivery metrics, not just whether people use the tools
 
-After 17 years, here's what I've learned:
-
-```
-Good engineering = boring decisions + relentless execution
-Good AI engineering = all of that + surviving hallucinations in prod 🙃
-```
-
-Companies are pouring money into AI tools and have no idea if it's working.  
-That's the gap I'm focused on.
-
----
-
-## 🚀 What You'll Find Here
-
-Experiments, builds, and documented thinking across the AI engineering stack.
-
-No tutorial rewrites. No copy-paste repos.  
-Just real problems, real architectures, and honest post-mortems.
+The hard part isn't the demo. It's making the system reliable, measurable, and defensible under production load.
 
 ```
-📦 RAG Pipelines          — built, broken, rebuilt better
-🤖 Agentic Workflows      — multi-agent systems that actually finish tasks
-📊 LLM Evaluation         — measuring what most teams ignore
-🔌 MCP Integrations       — Model Context Protocol in practice
-📝 Doc-Driven Development — with Claude Code and Cursor
+Most teams ship an AI feature.
+Few teams know if it's working three months later.
+Evaluation and observability aren't afterthoughts — they're the architecture.
 ```
 
 ---
 
-## 🛠️ What I Build With
+## 🛠️ Stack
 
 ### 🤖 Agentic AI & Orchestration
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Semantic Kernel](https://img.shields.io/badge/Semantic_Kernel-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white)
 ![CrewAI](https://img.shields.io/badge/CrewAI-FF6B6B?style=for-the-badge&logoColor=white)
 
-Multi-agent orchestration, tool calling, human-in-the-loop workflows.  
-One LLM doing everything was never the plan. Five agents arguing with each other is somehow the answer. 🤝
+Multi-agent coordination, tool calling, human-in-the-loop checkpoints, long-running workflow state management.  
+Frameworks are the easy part — the hard part is failure recovery and knowing when an agent loop should stop.
 
-### 🔍 RAG & Vector Search
+### 🔍 RAG & Document Intelligence
+
 ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white)
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare_Vectorize-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Cloudflare Vectorize](https://img.shields.io/badge/Cloudflare_Vectorize-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Azure Content Understanding](https://img.shields.io/badge/Azure_Content_Understanding-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
-Semantic search, hybrid retrieval, re-ranking, hallucination reduction.  
-Every RAG system works great on demos. Production is a different conversation. 😅
+Semantic search, BM25 hybrid retrieval, cross-encoder re-ranking, semantic chunking, hallucination reduction.  
+Azure Content Understanding for multimodal document ingestion — PDFs, tables, scanned documents, mixed-format corpora.
 
-### 🧠 LLM Platforms
+### 🧠 LLM Platforms & Infrastructure
+
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Anthropic](https://img.shields.io/badge/Anthropic_Claude-CC785C?style=for-the-badge&logoColor=white)
 ![AWS Bedrock](https://img.shields.io/badge/AWS_Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure AI Foundry](https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
+Azure AI Foundry for model management, fine-tuning pipelines, and enterprise-grade deployment at scale.
+
+### 📊 Evaluation & Observability
+
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Phoenix](https://img.shields.io/badge/Arize_Phoenix-6236FF?style=for-the-badge&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
+
+Trace collection, scorer libraries (LLM-as-judge + deterministic), dataset curation, regression detection.  
+If your AI system doesn't have a quality gate in CI, you're shipping blind.
+
 ### ☁️ Infra & MLOps
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-It works in staging. It will also work in prod.  
-*(It did not work in prod.)* 😶
-
 ### 💻 Languages & Frameworks
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -93,89 +93,120 @@ It works in staging. It will also work in prod.
 
 ---
 
-## 🏗️ How My AI Systems Usually Look
+## 🏗️ How I Think About AI System Architecture
 
 ```
-                    ┌──────────────────┐
-                    │   Business Goal  │
-                    └────────┬─────────┘
-                             ↓
-                    ┌──────────────────┐
-                    │  Orchestrator /  │
-                    │  Planner Agent   │
-                    └────────┬─────────┘
-                             ↓
-         ┌───────────────────┼───────────────────┐
-         ↓                   ↓                   ↓
-┌─────────────────┐ ┌─────────────────┐ ┌─────────────────┐
-│  Retrieval      │ │  Tool / API     │ │  Specialist     │
-│  Agent (RAG)    │ │  Agent          │ │  Agent          │
-└────────┬────────┘ └────────┬────────┘ └────────┬────────┘
-         └───────────────────┼───────────────────┘
-                             ↓
-                    ┌──────────────────┐
-                    │   Evaluator /    │
-                    │   Validator      │
-                    └────────┬─────────┘
-                             ↓
-                    ┌──────────────────┐
-                    │  Human Review    │  ← this is not optional
-                    └────────┬─────────┘
-                             ↓
-                    ┌──────────────────┐
-                    │  Measured Output │
-                    └──────────────────┘
+                    ┌──────────────────────┐
+                    │      User Intent     │
+                    └──────────┬───────────┘
+                               ↓
+                    ┌──────────────────────┐
+                    │  Planner / Router    │  ← context-aware, not rule-based
+                    └──────────┬───────────┘
+                               ↓
+         ┌─────────────────────┼─────────────────────┐
+         ↓                     ↓                     ↓
+┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐
+│  Retrieval      │  │  Tool Execution │  │  Specialist     │
+│  Agent (RAG)    │  │  Agent          │  │  Agent          │
+│                 │  │                 │  │                 │
+│ hybrid search   │  │ external APIs   │  │ domain-specific │
+│ re-ranking      │  │ structured data │  │ reasoning       │
+│ context grounding│  │ side effects    │  │                 │
+└────────┬────────┘  └────────┬────────┘  └────────┬────────┘
+         └─────────────────────┼─────────────────────┘
+                               ↓
+                    ┌──────────────────────┐
+                    │  Evaluation Layer    │  ← scorers run on every response
+                    │                      │
+                    │  faithfulness        │
+                    │  relevance           │
+                    │  task completion     │
+                    └──────────┬───────────┘
+                               ↓
+                    ┌──────────────────────┐
+                    │  Human Review Gate   │  ← not optional in enterprise
+                    └──────────┬───────────┘
+                               ↓
+                    ┌──────────────────────┐
+                    │  Traced Output       │  ← every span captured
+                    └──────────────────────┘
 ```
 
-Notice the Evaluator. Notice the Human Review step.  
-Most teams skip both. That's why most AI projects fail in production. 🎯
+The Evaluation Layer is not a post-launch concern.  
+It runs in the request path, feeds the CI gate, and surfaces regressions before they reach production.
 
 ---
 
-## 🧪 Current Experiments
+## 🚢 What I've Shipped
 
-### 🔬 AI ROI Measurement Framework
-Enterprises spend on AI. Nobody tracks outcomes.  
-Building a framework to close the measurement gap — from token costs to business value.
+### 🏢 Enterprise Agentic Platform
+Multi-agent system in production at NASDAQ-listed companies. Handles complex, multi-step enterprise workflows with tool execution, state persistence, and human-in-the-loop approval checkpoints. Designed for reliability under load — not just accuracy on evals.
 
-**Tech:** Python · LangSmith · Custom Eval Harness · LangGraph
-
----
-
-### 🕸️ Agentic Knowledge Graph Builder
-Takes unstructured documents → builds a queryable knowledge graph → enables multi-hop reasoning across enterprise data.
-
-**Tech:** Python · LangGraph · Neo4j · Claude · FastAPI
+**Architecture:** LangGraph · Azure AI Foundry · Azure OpenAI · FastAPI · Kubernetes  
+**Problem it solves:** Automates workflows that previously required multiple human handoffs across departments.
 
 ---
 
-### 🔁 Self-Healing RAG Pipeline
-RAG that monitors its own retrieval quality and auto-tunes chunking, embedding strategy, and re-ranking weights.
+### 🔍 Enterprise RAG Platform
+Production RAG system for large-scale document corpora — contracts, compliance docs, technical manuals.  
+Handles multimodal ingestion (PDFs, scanned docs, mixed formats) through Azure Content Understanding, feeds a hybrid retrieval layer, and grounds LLM responses with source attribution.
 
-**Tech:** Python · FAISS · Pinecone · LangChain · LLM-as-Judge
-
----
-
-### 📋 MCP Server Ecosystem
-Building production-grade MCP servers for enterprise workflows — Jira, Confluence, internal knowledge bases.
-
-**Tech:** TypeScript · Node.js · MCP SDK · Claude Code
+**Architecture:** Azure Content Understanding · OpenSearch · Cross-encoder re-ranking · LangChain · FastAPI  
+**Key design decisions:** Semantic + BM25 hybrid retrieval outperformed pure dense search by ~18% on domain-specific corpora. Chunking strategy varies by document type — fixed-size for structured docs, semantic chunking for unstructured.
 
 ---
 
-## 🔥 Currently Thinking About
+### 🧪 AI Quality Gate — Traces, Scorers, and CI Integration
+An evaluation framework for AI applications. Captures traces across the full request path, runs a scorer library (LLM-as-judge + deterministic checks) against curated test datasets, and blocks a PR if quality scores regress below threshold.
 
 ```
-├── LLM Evaluation at scale          — not vibes, actual metrics
-├── Agentic system reliability        — failure modes in multi-agent loops
-├── MCP as enterprise middleware      — the protocol that might actually stick
-├── AI org design                     — what does the AI-native eng team look like?
-└── Documentation-driven development  — Claude Code + Cursor in production
+PR opened
+   ↓
+Eval suite runs against golden dataset
+   ↓
+Scorers: faithfulness · relevance · task completion · format compliance
+   ↓
+Score delta computed against baseline
+   ↓
+CI gate: PASS (merge allowed) or BLOCK (regression detected)
 ```
 
-The AI tooling landscape changes every two weeks.  
-I stopped chasing every framework.  
-Now I focus on what works at the system level. 🏗️
+**What this solves:** Most teams find out their LLM prompt change broke something from user complaints. This catches it at review time.  
+**Tech:** OpenTelemetry · LangSmith · custom scorer library · GitHub Actions
+
+---
+
+### 📐 AI Engineering ROI Measurement
+Instrumentation layer that measures whether AI coding tools are improving engineering delivery — not just adoption metrics.  
+Tracks cycle time, review depth, defect rates, and PR quality before/after AI tool rollout. Surfaces the delta, not the vanity number.
+
+```
+Adoption metric (what most teams track): "X% of engineers use Copilot"
+Delivery metric (what actually matters): "Cycle time dropped 23%, review comments on logic errors down 31%"
+```
+
+**Why it matters:** Most engineering orgs can't answer whether their AI tooling investment is working. This makes the answer measurable and defensible.  
+**Tech:** GitHub API · custom analytics pipeline · Python · dashboarding layer
+
+---
+
+### 🔌 Enterprise MCP Server Ecosystem
+Production-grade MCP servers connecting Claude to enterprise knowledge systems — Jira, Confluence, internal knowledge bases, ticketing systems.  
+Designed for security, auditability, and low-latency tool execution in agentic workflows.
+
+**Tech:** TypeScript · Node.js · MCP SDK · Claude · enterprise auth integration
+
+---
+
+## 🔥 Currently Working On
+
+```
+├── Extending the AI quality gate     — multi-model support, async scorer execution
+├── Agentic RAG evaluation            — retrieval quality scoring in the request path
+├── MCP in enterprise security perimeters — auth, audit logs, rate limiting
+└── AI delivery ROI — expanding signals beyond GitHub to incident rate, oncall load
+```
 
 ---
 
@@ -192,7 +223,7 @@ Now I focus on what works at the system level. 🏗️
 
 ---
 
-## 📫 Let's Connect
+## 📫 Connect
 
 <p align="left">
   <a href="https://www.linkedin.com/in/thinklikeacto/" target="_blank">
@@ -203,8 +234,8 @@ Now I focus on what works at the system level. 🏗️
   </a>
 </p>
 
-If you're building AI systems and running into the gap between "it works in the demo" and "it works in production" — let's talk.
+If you're building AI systems and want to talk evaluation architecture, production reliability, or making the ROI case for AI investment — reach out.
 
 ---
 
-*Building in public. Thinking out loud. Shipping anyway.* 🚀
+*Building in public. Shipping in production.* 🚀
