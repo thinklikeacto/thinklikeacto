@@ -98,45 +98,6 @@ It works in staging. It will also work in prod.
 
 ---
 
-## 🏗️ How My AI Systems Usually Look
-
-```
-                    ┌──────────────────┐
-                    │   Business Goal  │
-                    └────────┬─────────┘
-                             ↓
-                    ┌──────────────────┐
-                    │  Orchestrator /  │
-                    │  Planner Agent   │
-                    └────────┬─────────┘
-                             ↓
-         ┌───────────────────┼───────────────────┐
-         ↓                   ↓                   ↓
-┌─────────────────┐ ┌─────────────────┐ ┌─────────────────┐
-│  Retrieval      │ │  Tool / API     │ │  Specialist     │
-│  Agent (RAG)    │ │  Agent          │ │  Agent          │
-└────────┬────────┘ └────────┬────────┘ └────────┬────────┘
-         └───────────────────┼───────────────────┘
-                             ↓
-                    ┌──────────────────┐
-                    │   Evaluator /    │
-                    │   Validator      │
-                    └────────┬─────────┘
-                             ↓
-                    ┌──────────────────┐
-                    │  Human Review    │  ← this is not optional
-                    └────────┬─────────┘
-                             ↓
-                    ┌──────────────────┐
-                    │  Measured Output │
-                    └──────────────────┘
-```
-
-Notice the Evaluator. Notice the Human Review step.  
-Most teams skip both. That's why most AI projects fail in production. 🎯
-
----
-
 ## 🧪 Current Experiments
 
 ### 🔬 AI ROI Measurement Framework
